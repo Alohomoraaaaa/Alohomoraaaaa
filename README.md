@@ -9,7 +9,7 @@
 
 ## 🚀 About Me
 
-* Penultimate semester CS Engineering
+* Final semester Computer Engineering
 * I blend **design** & **logic**
 * Computer Engineering Student | Data Analytics, Web Development & Machine Learning Enthusiast
 * Skilled in Python, SQL, BI Tools, Machine Learning & Data Visualization.
@@ -20,11 +20,12 @@
 
 ## `~/` toolbox
 
-<img src="https://skillicons.dev/icons?i=python,java,cpp,c,js,html,css,mysql,fastapi,firebase,supabase,docker,git,github,vscode&perline=8" />
+<img src="https://skillicons.dev/icons?i=python,java,cpp,c,js,html,css,mysql,fastapi,django,firebase,supabase,docker,git,github,vscode,postman&perline=9" />
 
 <br><br>
 
 <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white" />
+<img src="https://img.shields.io/badge/Microsoft%20Fabric-742774?style=flat-square&logo=microsoftfabric&logoColor=white" />
 <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" />
 <img src="https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white" />
 <img src="https://img.shields.io/badge/REST%20API-555555?style=flat-square" />
@@ -36,28 +37,11 @@
 
 <div align="center">
 
-## `~/` skill radar
-
-<img src="https://quickchart.io/chart?width=520&height=420&c=%7Btype%3A%27radar%27%2Cdata%3A%7Blabels%3A%5B%27Python%27%2C%27SQL%27%2C%27Machine%20Learning%27%2C%27Data%20Visualization%27%2C%27Web%20Development%27%2C%27UI%2FUX%27%2C%27Statistics%27%5D%2Cdatasets%3A%5B%7Blabel%3A%27Skills%27%2Cdata%3A%5B90%2C88%2C82%2C86%2C75%2C78%2C80%5D%2CbackgroundColor%3A%27rgba%28247%2C92%2C126%2C0.20%29%27%2CborderColor%3A%27%23F75C7E%27%2CpointBackgroundColor%3A%27%23F75C7E%27%2CborderWidth%3A2%7D%5D%7D%2Coptions%3A%7Bscale%3A%7Bticks%3A%7Bdisplay%3Afalse%7D%2CpointLabels%3A%7BfontSize%3A12%2CfontColor%3A%27%23999999%27%7D%2CgridLines%3A%7Bcolor%3A%27%23333333%27%7D%2CangleLines%3A%7Bcolor%3A%27%23333333%27%7D%7D%2Clegend%3A%7Bdisplay%3Afalse%7D%7D%7D" width="520" alt="Skill radar">
-
-</div>
----
-
-<div align="center">
-
 ## `~/` github activity
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Alohomoraaaaa&theme=radical" width="110%" />
 
 <br>
-</div>
-
----
-
-## `~/` contribution calendar
-
-<picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg"> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg"> <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" width="90%" alt="GitHub contribution snake"> </picture>
-
 </div>
 
 ---
