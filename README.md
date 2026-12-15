@@ -46,13 +46,14 @@
 
 ---
 
-## `~/` selected work
+<div align="center">
 
 | Project | Description |
 |:---|:---|
 | **Data Analytics** | Data-driven projects involving analysis, visualization and meaningful insights. |
 | **Machine Learning** | Machine learning projects involving preprocessing, modelling and evaluation. |
 | **Web Development** | Applications combining frontend interfaces, APIs, databases and backend services. |
+</div>
 
 ---
 
